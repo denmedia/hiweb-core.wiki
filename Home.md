@@ -3,12 +3,12 @@
 
 ## Contents:
 ### 1. For users without knowledge of the development. Working in the admin panel.
-*. Basic Settings plugin.
-*. Additional settings admin panel WordPress.
+1. Basic Settings plugin.
+1. Additional settings admin panel WordPress.
 
 ### 2. For developers, layout templates, sites by WP and low-level programmers. Admin and some programming.
-*. Customize your own repository of plugins and assets list (own scripts CSS, JS).
-*. Basics of Web Core API for low-level programmers
+1. Customize your own repository of plugins and assets list (own scripts CSS, JS).
+1. Basics of Web Core API for low-level programmers
 
 ### 3. For PHP developers.
-*. Using a base class, using the `hiweb ()`
+1. Using a base class, using the `hiweb ()`
