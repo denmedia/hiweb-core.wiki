@@ -15,6 +15,7 @@
 
 ### 2. For developers, layout templates, sites by WP and low-level programmers. Admin and some programming.
 2.1. Customize your own repository of plugins and assets list (own scripts CSS, JS).
+    General description of the establishment and operation of the server plug-ins and assets list (the repository will be soon). Principles of connection of the same Asset of various plug-ins.
 
 2.2. Basics of Web Core API for low-level programmers
 
