@@ -10,7 +10,7 @@
 
 ## Contents:
 ### 1. For users without knowledge of the development. Working in the admin panel.
-1.1. Basic Settings andfunctions of plugin.
+1.1. Basic Settings and functions of plugin.
 
 1.2. Additional settings admin panel WordPress.
 
