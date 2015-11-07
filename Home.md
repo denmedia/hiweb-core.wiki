@@ -20,7 +20,7 @@
 
 ***
 
-### 3. For PHP developers. Using a PHP function `hiweb ()`
+### 3. For PHP developers. Using a PHP function hiweb ()
 3.1. hiweb()
 
 3.2. hiweb()->file()
