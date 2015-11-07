@@ -1,9 +1,9 @@
 # hiWeb Core - is a WordPress 4 plugin and small api framework!
 
 ### Main Download Online WordPress.com:
-[Official Page plugin **hiWeb Core** Online WordPress.com](http://wordpress.org/plugins/hiweb-core/)
+1. [Official Page plugin **hiWeb Core** Online WordPress.com](http://wordpress.org/plugins/hiweb-core/)
 
-[This is my second main plug for the organization of the server plug-ins and assets list **hiWeb Plugins Server** Online WordPress.com](http://wordpress.org/plugins/hiweb-plugins-server/)
+1. [This is my second main plug for the organization of the server plug-ins and assets list **hiWeb Plugins Server** Online WordPress.com](http://wordpress.org/plugins/hiweb-plugins-server/)
 
 
 ***
