@@ -135,9 +135,10 @@ echo hiweb()->getStr_urlFull();
 
 ***
 
-#### hiweb()->do_mail($to=null, $theme='тема письма', $htmlContent='текст сообщения', $from = null)
+#### hiweb()->do_mail($to=null, $theme, $htmlContent, $from = null)
 Send mail to one or more recipients
-`$to` - Address box, or 'mail1 @ mail.ru, mail2 @ mail.ru ...', or array (mail1@mail.ru, mail2@mail.ru, ...)
+
+`$to` - Address box like `mail1@mail.com`, or `mail1@mail.ru,mail2@mail.ru,...`, or `array(mail1@mail.ru, mail2@mail.ru, ...)`
 
 `$theme` - Theme of message
 
