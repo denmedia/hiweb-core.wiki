@@ -12,7 +12,7 @@
 ### 1. For users without knowledge of the development. Working in the admin panel.
 1.1. [Basic Settings and functions of plugin.](https://github.com/hiweb-moscow/hiweb-core/wiki/Basic-Settings-and-functions-of-plugin)
 
-1.2. [Users admin-menu.](#)
+1.2. [Users admin-menu.](https://github.com/hiweb-moscow/hiweb-core/wiki/Users-admin-menu)
 
 
 ***
