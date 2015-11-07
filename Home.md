@@ -20,5 +20,11 @@
 
 ***
 
-### 3. For PHP developers. Using a base class, using the `hiweb ()`
-3.1. Using a base class, using the `hiweb ()`
+### 3. For PHP developers. Using a base function `hiweb ()`
+3.1. hiweb()
+
+3.2. hiweb()->file()
+
+3.3. hiweb()->string()
+
+3.4. hiweb()->array()
