@@ -153,9 +153,15 @@ function foo($bar){
     for ($i = 1; $i <= 100000000000000000000000000; $i++) {
         $bar = $bar * 2 + $bar;
     }
+    //Create cache, using our argument
     return hiweb()->cache($bar);
 }
-echo foo(2); //The first execution of the entire, using our argument
-echo foo(2); //Bypassing all code of the function returns the value already cached, Using our argument
-echo foo(3); //The first performance of the same function, but with a new value will automatically create another cache with another value
+//The first execution of the entire, using our argument
+echo foo(2);
+
+//Bypassing all code of the function returns the value already cached, using our argument
+echo foo(2);
+
+//The first performance of the same function, but with a new value will automatically create another cache with another value
+echo foo(3);
 ```
