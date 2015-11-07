@@ -87,6 +87,7 @@ Returns TRUE, if the used mobile browser
 
 #### hiweb()->getStr_debugBacktraceFunctionLocate($depth = 1)
 Returns the path of the file and line where the routine is started
+
 `$depth` - depth of parenthood
 
 ##### Usage in sample.php file:
@@ -137,8 +138,11 @@ echo hiweb()->getStr_urlFull();
 #### hiweb()->do_mail($to=null, $theme='тема письма', $htmlContent='текст сообщения', $from = null)
 Send mail to one or more recipients
 `$to` - Address box, or 'mail1 @ mail.ru, mail2 @ mail.ru ...', or array (mail1@mail.ru, mail2@mail.ru, ...)
+
 `$theme` - Theme of message
+
 `$htmlContent` - html content of message
+
 `$from` - from line, eg `DenMedia <mymail@mail.net>`
 
 ***
