@@ -35,7 +35,7 @@ URL Conversion | Convert Cyrillic and other illegal characters of URL posts and 
 Option | Descriptions
 ---|---
 Plugins → Displays the path to the PHP file | Adds informative line of the file for each of the plug-ins.
-Tag <BASE> | Indicate in the header tag <BASE>, indicating the root of the site. [More...](http://www.w3schools.com/tags/tag_base.asp)
+Tag `<BASE>` | Indicate in the header tag `<BASE>`, indicating the root of the site. [More...](http://www.w3schools.com/tags/tag_base.asp)
 Script for all pages of site | Script for all pages of site, exclude admin panel. This script will be displayed in the footer. Use this field to enter the JavaScript, which should be placed on all pages of the site except the admin panel, for example: Google Analytics, Yandeks.Metrika
 
 
