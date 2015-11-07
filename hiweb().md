@@ -122,3 +122,40 @@ It returns the requested URL, relative to the root URL
 echo hiweb()->getStr_requestUrl();
 //Return: /foo/bar/?foo=bar
 ```
+
+***
+
+#### hiweb()->getStr_urlFull()
+Returns the full URL requested
+```php
+echo hiweb()->getStr_urlFull();
+//Return: http://mysite.net/foo/bar/?foo=bar
+```
+
+***
+
+#### hiweb()->do_mail($to=null, $theme='тема письма', $htmlContent='текст сообщения', $from = null)
+Send mail to one or more recipients
+`$to` - Address box, or 'mail1 @ mail.ru, mail2 @ mail.ru ...', or array (mail1@mail.ru, mail2@mail.ru, ...)
+`$theme` - Theme of message
+`$htmlContent` - html content of message
+`$from` - from line, eg `DenMedia <mymail@mail.net>`
+
+***
+
+#### hiweb()->cache($result = null) / hiweb()->cacheExists()
+Caches and returns data
+```php
+function foo($bar){
+    //Return cache if them exists
+    if(hiweb()->cacheExists()) return hiweb()->cache();
+    //The long and hard in the implementation of the code
+    for ($i = 1; $i <= 100000000000000000000000000; $i++) {
+        $bar = $bar * 2 + $bar;
+    }
+    return hiweb()->cache($bar);
+}
+echo foo(2); //The first execution of the entire, using our argument
+echo foo(2); //Bypassing all code of the function returns the value already cached, Using our argument
+echo foo(3); //The first performance of the same function, but with a new value will automatically create another cache with another value
+```
