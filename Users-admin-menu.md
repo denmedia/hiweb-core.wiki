@@ -1,0 +1,1 @@
+![](https://github.com/hiweb-moscow/hiweb-core/blob/master/screenshot-2.png)
