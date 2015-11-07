@@ -26,7 +26,7 @@
 ***
 
 ### 3. For PHP developers. Using a PHP function hiweb()
-3.1. hiweb()
+3.1. [hiweb()](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb())
 
 3.2. hiweb()->file()
 
