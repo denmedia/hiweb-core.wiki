@@ -17,5 +17,26 @@ Appearance → Widgets | Adds an item in the admin menu to edit widgets in a tem
 Admin menu → Options | Adds an item in the admin menu to edit the basic settings WordPress. Just display the item directly in the admin panel.
 
 ## Posts/Pages editor
+Option | Descriptions
+---|---
+Posts → Use custome title | Enable set custom title for post/page. Use in PHP teplate that: `<?php the_title(); ?`
+Posts → Исключать перечисленные ниже типы записей | Check this box to the following types of records are not used custom titlos, in turn, all others will use it.
+Posts → Типы записей, связанные с кастомным титлом | Select the types of positions in which you need to install or not to install a custom title
+Posts → Thumbnails support | Enable support upload thumbnail for post/page
+Posts → Support extend post types | Enable support all types of posts [More...](https://codex.wordpress.org/Post_Formats)
+
 ## Symbols convert
+Option | Descriptions
+---|---
+Convert file names to latin-symbols | Convert Cyrillic and other invalid characters in the name of the downloadable files in the letters.
+URL Conversion | Convert Cyrillic and other illegal characters of URL posts and pages in Latin letters.
+
 ## Others WP settings
+Option | Descriptions
+---|---
+Plugins → Displays the path to the PHP file | Adds informative line of the file for each of the plug-ins.
+Tag <BASE> | Indicate in the header tag <BASE>, indicating the root of the site. [More...](http://www.w3schools.com/tags/tag_base.asp)
+Script for all pages of site | Script for all pages of site, exclude admin panel. This script will be displayed in the footer. Use this field to enter the JavaScript, which should be placed on all pages of the site except the admin panel, for example: Google Analytics, Yandeks.Metrika
+
+
+### Do not forget to click "Save Changes"!
