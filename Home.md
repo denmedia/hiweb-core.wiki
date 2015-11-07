@@ -3,7 +3,7 @@
 
 ## Contents:
 1. For users without knowledge of the development. Working in the admin panel.
-⋅⋅1. Basic Settings plugin.
+  1. Basic Settings plugin.
 1. Additional settings admin panel WordPress.
 1. For developers, layout templates, sites by WP and low-level programmers. Admin and some programming.
 1. Customize your own repository of plugins and assets list (own scripts CSS, JS).
