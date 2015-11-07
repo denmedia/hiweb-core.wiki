@@ -95,3 +95,30 @@ function foo(){ echo hiweb()->getStr_debugBacktraceFunctionLocate(1); }
 foo();
 //Return: var/user123/www/sample.php : 1
 ```
+
+***
+
+#### hiweb()->getStr_baseDir()
+Returns the root directory of the site. This function automatically detects the root folder of the site, starting on the search folder with the file index.php
+```php
+echo hiweb()->getStr_baseDir();
+//Return: var/user123/www/
+```
+
+***
+
+#### hiweb()->getStr_baseUrl()
+Returns the root URL of the site, including the fact if the site lay in a subfolder or domain 3 levels
+```php
+echo hiweb()->getStr_baseUrl();
+//Return: http://mysite.net
+```
+
+***
+
+#### hiweb()->getStr_requestUrl()
+It returns the requested URL, relative to the root URL
+```php
+echo hiweb()->getStr_requestUrl();
+//Return: /foo/bar/?foo=bar
+```
