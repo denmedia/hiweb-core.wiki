@@ -1,20 +1,76 @@
 #### hiweb()->request($keyMix, $def = null);
-Returns the value of $ _REQUEST array
+Returns the value of `$_REQUEST` array
+
+`$keyMix` - Key in or array of sub-keys the array $ _REQUEST
+
+`$def` - Specify the return value in the event key is not found
+
 ```php
 echo hiweb()->request('foo'); //Return $_REQUEST['foo'] or $_GET['foo'] or $_POST['foo']
-echo hiweb()->request(array('foo','bar'); //Return $_REQUEST['foo']['bar]...
+echo hiweb()->request(array('foo','bar')); //Return $_REQUEST['foo']['bar]...
 echo hiweb()->request('foo2', 'noexists'); //Return 'notexist' if $_REQUEST['foo2'] is not exists
 ```
 
-
 ***
-
 
 #### hiweb()->getVal_fromArr($haystack = array(), $keyMix = '', $def = null)
 Returns the value of the array, including embedded keys
+
+`$haystack` - The array in which you want to find the value for a key
+
+`$keyMix` - Key in or array of sub-keys the array `$haystack`
+
 ```php
 $a = array('foo' => 'bar');
 $b = array('foo' => array('bar' => 'bingo!'));
 echo hiweb()->getVal_fromArr($a, 'foo'); //bar
 echo hiweb()->getVal_fromArr($b, array('foo','bar')); //bingo!
+```
+
+***
+
+#### hiweb()->debug($showBacktrace = false)
+Includes DEBUG mode with the output of all errors, including fatal. Warning, this function needs to be called up to the known errors in PHP.
+
+`$showBacktrace` - Show additional information along with errors
+
+```php
+hiweb()->debug();
+```
+
+***
+
+#### hiweb()->print_r($mixed, $delph = 10, $echo = true)
+Print the contents of the variable in HTML, including display styles
+
+```php
+$a = array('foo' => 'bar', array(1, 2));
+hiweb()->print_r($a); //print array $a
+```
+
+***
+
+#### hiweb()->do_redirect($url = '', $permanent = true)
+Prints JavaScript, forcing the browser to perform a redirect to a specified URL, or the root URL of the web
+```php
+hiweb()->do_redirect('github.com');
+```
+
+***
+
+#### hiweb()->getArr_clientInfo()
+Returns an array of information about the browser and so on ...
+```php
+print_r( hiweb()->getArr_clientInfo() );
+/*
+array(
+    'ip' => '192.168.0.1',
+    'browser' => 'chrome',
+    'version' => '40.32.156',
+    'name' => 'Google Chrome',
+    'comm' => 'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.7) Gecko/20040803 Firefox/0.9.3',
+    'mobile' => false,
+    'platform' => 'windows'
+)
+*/
 ```
