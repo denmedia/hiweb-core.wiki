@@ -6,9 +6,12 @@ Returns the value of `$_REQUEST` array
 `$def` - Specify the return value in the event key is not found
 
 ```php
-echo hiweb()->request('foo'); //Return $_REQUEST['foo'] or $_GET['foo'] or $_POST['foo']
-echo hiweb()->request(array('foo','bar')); //Return $_REQUEST['foo']['bar]...
-echo hiweb()->request('foo2', 'noexists'); //Return 'notexist' if $_REQUEST['foo2'] is not exists
+//Return $_REQUEST['foo'] or $_GET['foo'] or $_POST['foo']
+echo hiweb()->request('foo');
+//Return $_REQUEST['foo']['bar]...
+echo hiweb()->request(array('foo','bar'));
+//Return 'notexist' if $_REQUEST['foo2'] is not exists
+echo hiweb()->request('foo2', 'noexists');
 ```
 
 ***
@@ -73,4 +76,22 @@ array(
     'platform' => 'windows'
 )
 */
+```
+
+***
+
+#### hiweb()->getBool_mobileBrowser()
+Returns TRUE, if the used mobile browser
+
+***
+
+#### hiweb()->getStr_debugBacktraceFunctionLocate($depth = 1)
+Returns the path of the file and line where the routine is started
+`$depth` - depth of parenthood
+
+##### Usage in sample.php file:
+```php
+function foo(){ echo hiweb()->getStr_debugBacktraceFunctionLocate(1); }
+foo();
+//Return: var/user123/www/sample.php : 1
 ```
