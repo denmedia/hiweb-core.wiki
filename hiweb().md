@@ -71,7 +71,7 @@ array(
     'browser' => 'chrome',
     'version' => '40.32.156',
     'name' => 'Google Chrome',
-    'comm' => 'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.7) Gecko/20040803 Firefox/0.9.3',
+    'comm' => 'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US;....',
     'mobile' => false,
     'platform' => 'windows'
 )
@@ -159,9 +159,11 @@ function foo($bar){
 //The first execution of the entire, using our argument
 echo foo(2);
 
-//Bypassing all code of the function returns the value already cached, using our argument
+/*Bypassing all code of the function returns the value already
+cached, using our argument*/
 echo foo(2);
 
-//The first performance of the same function, but with a new value will automatically create another cache with another value
+/*The first performance of the same function, but with a new
+value will automatically create another cache with another value*/
 echo foo(3);
 ```
