@@ -1,4 +1,4 @@
-#### hiweb()->request($keyMix, $def = null);
+#### hiweb()→request($keyMix, $def = null);
 Returns the value of `$_REQUEST` array
 
 `$keyMix` - Key in or array of sub-keys the array $ _REQUEST
@@ -16,7 +16,7 @@ echo hiweb()->request('foo2', 'noexists');
 
 ***
 
-#### hiweb()->getVal_fromArr($haystack = array(), $keyMix = '', $def = null)
+#### hiweb()→getVal_fromArr($haystack = array(), $keyMix = '', $def = null)
 Returns the value of the array, including embedded keys
 
 `$haystack` - The array in which you want to find the value for a key
@@ -32,7 +32,7 @@ echo hiweb()->getVal_fromArr($b, array('foo','bar')); //bingo!
 
 ***
 
-#### hiweb()->debug($showBacktrace = false)
+#### hiweb()→debug($showBacktrace = false)
 Includes DEBUG mode with the output of all errors, including fatal. Warning, this function needs to be called up to the known errors in PHP.
 
 `$showBacktrace` - Show additional information along with errors
@@ -43,7 +43,7 @@ hiweb()->debug();
 
 ***
 
-#### hiweb()->print_r($mixed, $delph = 10, $echo = true)
+#### hiweb()→print_r($mixed, $delph = 10, $echo = true)
 Print the contents of the variable in HTML, including display styles
 
 ```php
@@ -53,7 +53,7 @@ hiweb()->print_r($a); //print array $a
 
 ***
 
-#### hiweb()->do_redirect($url = '', $permanent = true)
+#### hiweb()→do_redirect($url = '', $permanent = true)
 Prints JavaScript, forcing the browser to perform a redirect to a specified URL, or the root URL of the web
 ```php
 hiweb()->do_redirect('github.com');
@@ -61,7 +61,7 @@ hiweb()->do_redirect('github.com');
 
 ***
 
-#### hiweb()->getArr_clientInfo()
+#### hiweb()→getArr_clientInfo()
 Returns an array of information about the browser and so on ...
 ```php
 print_r( hiweb()->getArr_clientInfo() );
@@ -80,12 +80,12 @@ array(
 
 ***
 
-#### hiweb()->getBool_mobileBrowser()
+#### hiweb()→getBool_mobileBrowser()
 Returns TRUE, if the used mobile browser
 
 ***
 
-#### hiweb()->getStr_debugBacktraceFunctionLocate($depth = 1)
+#### hiweb()→getStr_debugBacktraceFunctionLocate($depth = 1)
 Returns the path of the file and line where the routine is started
 
 `$depth` - depth of parenthood
@@ -99,7 +99,7 @@ foo();
 
 ***
 
-#### hiweb()->getStr_baseDir()
+#### hiweb()→getStr_baseDir()
 Returns the root directory of the site. This function automatically detects the root folder of the site, starting on the search folder with the file index.php
 ```php
 echo hiweb()->getStr_baseDir();
@@ -108,7 +108,7 @@ echo hiweb()->getStr_baseDir();
 
 ***
 
-#### hiweb()->getStr_baseUrl()
+#### hiweb()→getStr_baseUrl()
 Returns the root URL of the site, including the fact if the site lay in a subfolder or domain 3 levels
 ```php
 echo hiweb()->getStr_baseUrl();
@@ -117,25 +117,25 @@ echo hiweb()->getStr_baseUrl();
 
 ***
 
-#### hiweb()->getStr_requestUrl()
+#### hiweb()→getStr_requestUrl()
 It returns the requested URL, relative to the root URL
 ```php
-echo hiweb()->getStr_requestUrl();
+echo hiweb()→getStr_requestUrl();
 //Return: /foo/bar/?foo=bar
 ```
 
 ***
 
-#### hiweb()->getStr_urlFull()
+#### hiweb()→getStr_urlFull()
 Returns the full URL requested
 ```php
-echo hiweb()->getStr_urlFull();
+echo hiweb()→getStr_urlFull();
 //Return: http://mysite.net/foo/bar/?foo=bar
 ```
 
 ***
 
-#### hiweb()->do_mail($to=null, $theme, $htmlContent, $from = null)
+#### hiweb()→do_mail($to=null, $theme, $htmlContent, $from = null)
 Send mail to one or more recipients
 
 `$to` - Address box like `mail1@mail.com`, or `mail1@mail.ru,mail2@mail.ru,...`, or `array(mail1@mail.ru, mail2@mail.ru, ...)`
@@ -148,7 +148,7 @@ Send mail to one or more recipients
 
 ***
 
-#### hiweb()->cache($result = null) / hiweb()->cacheExists()
+#### hiweb()→cache($result = null) / hiweb()->cacheExists()
 Caches and returns data
 ```php
 function foo($bar){
