@@ -29,7 +29,7 @@
 3.1. [**hiweb()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb())
     Main hiWeb class
 
-3.2. [**hiweb()->file()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()--file())
+3.2. [**hiweb()->file()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()%E2%86%92file())
     Connect and classes for working with files
 
 3.3. **hiweb()->string()**
