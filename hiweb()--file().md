@@ -33,9 +33,9 @@ WTF??? Too much for such a small problem .... I choose `hiweb()->file()->js(...)
 Everything in this function connects all the rules of WordPress, so enjoin!
 
 **JS script will be searched for in the following locations:**
-1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb () -> file () -> js (...)`
+1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb()->file()->js(...)`
 
-1. `/js
+1. `/js`
 
 1. `/java`
 
@@ -60,15 +60,15 @@ In this example, the function will look for files in the folder `/foo`, `/bar`, 
 ***
 
 #### hiweb()→file()→getStr_jsUrl($jsPath = '')
-Returns the URL link to a file JS, using the same search for the file in the files as a function [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb%28%29--file%28%29/_edit#hiwebfilejsjspath---afterjquery--true-footer--false)
+Returns the URL link to a file JS, using the same search for the file in the files as a function [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()--file()#hiwebfilejsjspath---afterjquery--true-footer--false)
 
 ***
 
-#### hiweb()→file()→css($cssPath = '')
-Here is another popular feature for me. It is just like [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb%28%29--file%28%29/_edit#hiwebfilejsjspath---afterjquery--true-footer--false) looks for a CSS file and attaches it to all the rules WorPress.
+### hiweb()→file()→css($cssPath = '')
+Here is another popular feature for me. It is just like [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()--file()#hiwebfilejsjspath---afterjquery--true-footer--false) looks for a CSS file and attaches it to all the rules WorPress.
 
 **JS script will be searched for in the following locations:**
-1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb () -> file () -> js (...)`
+1. `/` - The current folder in which the file functions of PHP with connection CSS file `hiweb()->file()->css(...)`
 
 1. `/css`
 
@@ -80,11 +80,31 @@ Here is another popular feature for me. It is just like [`hiweb()->file()->js(..
 
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→getStr_cssUrl($cssPath = '')
+Returns the URL link to a file CSS, using the same search for the file in the files as a function [`hiweb()->file()->css(...)`]
 
 ***
 
-#### hiweb()→file()→
+### hiweb()→file()→inc($filePath = '', $requireOnce = true)
+Connecting php file using an automated search for files that are immediately adjacent to the source file, or lying next to folders, such as:
+
+1. `/`
+
+1. `/inc`
+
+1. `/include`
+
+1. Also in the name of the folder automatically will participate function name and class, which is located inside the function, for example:
+```php
+class foo{
+    public function bar(){
+        hiweb()->file()->js('myscript');
+    }
+}
+$foo = new foo();
+$foo->bar();
+```
+In this example, the function will look for files in the folder `/foo`, `/bar`, `/foo-bar` and a lot more where 
 
 ***
 
