@@ -12,7 +12,7 @@ Returns the permissions on the file / folder
 
 ***
 
-#### hiweb()→file()→js($jsPath = '', $afterJQuery = true, $footer = false)
+### hiweb()→file()→js($jsPath = '', $afterJQuery = true, $footer = false)
 Oh-oh, this is my most popular feature Quick include file JS. The fact is that every time when a new script is very hard and inconvenient to write the path to the file. This feature will automatically find the file, located near with PHP, or will look at it in a folder JS, INCLUDE, etc ...
 
 **Use that:**
@@ -24,19 +24,59 @@ hiweb()->file()->js('script');
 For example, to connect to the same script in WordPress look like this:
 ```php
 function my_scripts_method() {
-	wp_enqueue_script('newscript',plugins_url( '/js/newscript.js', __FILE__ ), array( 'scriptaculous' ));
+	wp_enqueue_script('newscript',plugins_url( '/script.js', __FILE__ ), array( 'myscript' ));
 }    
 add_action( 'wp_enqueue_scripts', 'my_scripts_method' );
 ```
 WTF??? Too much for such a small problem .... I choose `hiweb()->file()->js(...)`!
 
+Everything in this function connects all the rules of WordPress, so enjoin!
+
+**JS script will be searched for in the following locations:**
+1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb () -> file () -> js (...)`
+
+1. `/js
+
+1. `/java`
+
+1. `/javascript`
+
+1. `/javascripts`
+
+1. `/include`
+
+1. Also in the name of the folder automatically will participate function name and class, which is located inside the function, for example:
+```php
+class foo{
+    public function bar(){
+        hiweb()->file()->js('myscript');
+    }
+}
+$foo = new foo();
+$foo->bar();
+```
+In this example, the function will look for files in the folder `/foo`, `/bar`, `/foo-bar` and a lot more where ...
+
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→getStr_jsUrl($jsPath = '')
+Returns the URL link to a file JS, using the same search for the file in the files as a function [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb%28%29--file%28%29/_edit#hiwebfilejsjspath---afterjquery--true-footer--false)
 
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→css($cssPath = '')
+Here is another popular feature for me. It is just like [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb%28%29--file%28%29/_edit#hiwebfilejsjspath---afterjquery--true-footer--false) looks for a CSS file and attaches it to all the rules WorPress.
+
+**JS script will be searched for in the following locations:**
+1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb () -> file () -> js (...)`
+
+1. `/css`
+
+1. `/style`
+
+1. `/styles`
+
+1. `/template`
 
 ***
 
