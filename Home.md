@@ -29,38 +29,38 @@
 3.1. [**hiweb()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb())
     Main hiWeb class
 
-3.2. [**hiweb()->file()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()%E2%86%92file())
+3.2. [**hiweb()→file()**](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()%E2%86%92file())
     Connect and classes for working with files
 
-3.3. **hiweb()->string()**
+3.3. **hiweb()→string()**
     Connect and classes for working with a string variable
 
-3.4. **hiweb()->input()**
+3.4. **hiweb()→input()**
     Connect and classes for working with forms and fields INPUT
 
-3.5. **hiweb()->array2()**
+3.5. **hiweb()→array2()**
     Connect and classes for working with arrays
 
-3.6. **hiweb()->curl()**
+3.6. **hiweb()→curl()**
     Connect and classes for working with remote servers
 
-3.7. **hiweb()->wp()**
+3.7. **hiweb()→wp()**
     Connect and class to work with WordPress functions
 
-3.8. **hiweb()->tpl()**
+3.8. **hiweb()→tpl()**
     Connect and class [**Smarty PHP Template Engine**](http://www.smarty.net/ "Go to official page").
 
-3.9. **hiweb()->html()**
+3.9. **hiweb()→html()**
 Connect and class [**PHP Simple HTML DOM Parser**](http://simplehtmldom.sourceforge.net/ "Go to official page")
 
-3.10. **hiweb()->console()**
+3.10. **hiweb()→console()**
 Quick and easy way to get information from PHP to the console
 
-3.11. **hiweb()->ctp()**
+3.11. **hiweb()→ctp()**
 Connect and class [**SupertCPT**](https://github.com/mboynes/super-cpt "") for easy and fast creation Custome Post Type of WordPress and install them taxonomies and meta-data on a page editor post. This class has been slightly modified by me.
 
-3.12. **hiweb()->cron()**
+3.12. **hiweb()→cron()**
 Installation and management of CRON system on a server with PHP
 
-3.13. **hiweb()->url()**
+3.13. **hiweb()→url()**
 Connect and class URL handling
