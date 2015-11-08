@@ -126,7 +126,7 @@ It removes the folder with all its files and folders. The fact is that in some c
 
 ***
 
-#### hiweb()→file()→asset($slug = '', $jsMix = array(), $cssMix = array(), $excludeAdminPage = true, $excludeLoginPage = true, $loadInFooter = false)
+### hiweb()→file()→asset($slug = '', $jsMix = array(), $cssMix = array(), $excludeAdminPage = true, $excludeLoginPage = true, $loadInFooter = false)
 The main function, which is crucial in the assets list. It connects required to develop a template or other plug-in scripts. _Description in the development of ..._
 
 ***
