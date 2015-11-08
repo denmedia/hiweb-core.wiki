@@ -33,6 +33,7 @@ WTF??? Too much for such a small problem .... I choose `hiweb()->file()->js(...)
 Everything in this function connects all the rules of WordPress, so enjoin!
 
 **JS script will be searched for in the following locations:**
+
 1. `/` - The current folder in which the file functions of PHP with connection JS file `hiweb()->file()->js(...)`
 
 1. `/js`
@@ -68,6 +69,7 @@ Returns the URL link to a file JS, using the same search for the file in the fil
 Here is another popular feature for me. It is just like [`hiweb()->file()->js(...)`](https://github.com/hiweb-moscow/hiweb-core/wiki/hiweb()--file()#hiwebfilejsjspath---afterjquery--true-footer--false) looks for a CSS file and attaches it to all the rules WorPress.
 
 **JS script will be searched for in the following locations:**
+
 1. `/` - The current folder in which the file functions of PHP with connection CSS file `hiweb()->file()->css(...)`
 
 1. `/css`
@@ -108,15 +110,24 @@ In this example, the function will look for files in the folder `/foo`, `/bar`, 
 
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→do_foldersAutoCreate($dirPath)
+Create a folder and also of its subfolders, for example, we have an empty folder `foo`. It is necessary to create three subfolders **a**, **b**, **c** with the following structure `foo/a/b/c`. Create:
+```php
+hiweb()→file()→do_foldersAutoCreate('foo/a/b/c');
+```
+That's all!
+
+Retur: TRUE - if the folders have been created, otherwise FALSE
 
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→do_unlinkDir($dirPath)
+It removes the folder with all its files and folders. The fact is that in some cases the standard methods to delete a file folder and other folders fail. This function "cleans" the contents of the folder before removing it.
 
 ***
 
-#### hiweb()→file()→
+#### hiweb()→file()→asset($slug = '', $jsMix = array(), $cssMix = array(), $excludeAdminPage = true, $excludeLoginPage = true, $loadInFooter = false)
+The main function, which is crucial in the assets list. It connects required to develop a template or other plug-in scripts. _Description in the development of ..._
 
 ***
 
