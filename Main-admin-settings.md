@@ -1,4 +1,4 @@
-![Main Options of hiWeb Core plugin](https://github.com/hiweb-moscow/hiweb-core/blob/master/screenshot-1.png)
+![Main Options of hiWeb Core plugin](https://github.com/hiweb-moscow/hiweb-core/blob/1.4.x.x/screenshot-1.png)
 On the main panel of the plugin settings you will see the following settings, which provide some handy features.
 
 ## Site migration
